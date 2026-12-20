@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- No policies are enforced. Admin status only prevents accidental
+     uninstall of the protection app while it is enabled. -->
+<device-admin>
+    <uses-policies />
+</device-admin>

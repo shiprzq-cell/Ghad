@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghad</string>
+
+    <string name="tagline">On-device website protection</string>
+
+    <string name="status_on">Protection active</string>
+    <string name="status_off">Protection off</string>
+
+    <string name="setup_label">SETUP</string>
+    <string name="row_vpn">VPN permission</string>
+    <string name="row_overlay">Display over other apps</string>
+    <string name="row_notif">Notifications</string>
+    <string name="row_admin">Prevent removal (device admin)</string>
+    <string name="row_privdns">Private DNS (network setting)</string>
+
+    <string name="state_granted">Granted</string>
+    <string name="state_required">Required</string>
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+    <string name="state_active">Active</string>
+    <string name="state_enabled">Enabled</string>
+    <string name="state_priv_off">Off</string>
+    <string name="state_priv_auto">Automatic</string>
+    <string name="state_priv_strict">Strict</string>
+    <string name="privdns_hint">Strict Private DNS can break all internet with a DNS filter. Set it to Off or Automatic: Settings, Network, Private DNS.</string>
+
+    <string name="preview_verse">Preview verse screen</string>
+    <string name="privacy_note">Filtering happens on this device. No browsing data leaves your phone.</string>
+    <string name="admin_hint">Enabled. To remove the app, first disable Ghad under Settings, then uninstall.</string>
+
+    <!-- Surah Al-Isra (17:32) -->
+    <string name="verse_ar_1">وَلَا تَقْرَبُوا الزِّنَىٰ</string>
+    <string name="verse_en_1">Do not go near adultery.</string>
+    <string name="verse_ar_2">إِنَّهُ كَانَ فَاحِشَةً</string>
+    <string name="verse_en_2">It is truly a shameful deed</string>
+    <string name="verse_ar_3">وَسَاءَ سَبِيلًا ﴿٣٢﴾</string>
+    <string name="verse_en_3">and an evil way.</string>
+
+    <string name="close_verse">Return</string>
+
+    <string name="lock_message">Protection is on.\n\nTurn it off in Ghad before changing settings, app info, or device admin.</string>
+    <string name="lock_go_home">Go home</string>
+    <string name="applock_desc">Ghad notices when Settings opens while protection is on and shows a calm notice until protection is turned off. It never reads your screen content.</string>
+    <string name="notif_channel_blocks">Block reminders</string>
+    <string name="notif_channel_vpn">Protection</string>
+    <string name="notif_vpn_text">Local DNS filter is running</string>
+    <string name="notif_blocked_title">Site blocked</string>
+</resources>

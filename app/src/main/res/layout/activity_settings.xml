@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="26dp"
+        android:paddingTop="24dp"
+        android:paddingEnd="26dp"
+        android:paddingBottom="40dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/btn_back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:padding="6dp"
+                android:text="&#8249;"
+                android:textColor="@color/white"
+                android:textSize="24sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="Settings"
+                android:textColor="@color/white"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- ================= PROTECTION ================= -->
+
+        <TextView
+            style="@style/SectionHeader"
+            android:text="PROTECTION" />
+
+        <LinearLayout
+            android:id="@+id/row_safesearch"
+            style="@style/RowVertical">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Strict SafeSearch" />
+
+                <Switch
+                    android:id="@+id/sw_safesearch"
+                    style="@style/RowSwitch" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/RowDesc"
+                android:text="Locks Google, Bing and DuckDuckGo to strict results through the local filter." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_autostart"
+            style="@style/RowVertical">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Auto-start on boot" />
+
+                <Switch
+                    android:id="@+id/sw_autostart"
+                    style="@style/RowSwitch" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/RowDesc"
+                android:text="Re-enable filtering automatically after the phone restarts." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_cooldown"
+            style="@style/RowVertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Pause cooldown" />
+
+                <TextView
+                    android:id="@+id/val_cooldown"
+                    style="@style/RowValue" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/RowDesc"
+                android:text="A calm wait before protection can be turned off, so it is never disabled on impulse." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_customlist"
+            style="@style/RowVertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Custom block &amp; allow list" />
+
+                <TextView
+                    android:id="@+id/val_customlist"
+                    style="@style/RowValue"
+                    android:text="Open" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/RowDesc"
+                android:text="Manually block extra domains, or allow a safe site that was flagged by mistake." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_update"
+            style="@style/RowVertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Update blocklist" />
+
+                <TextView
+                    android:id="@+id/val_blocklist"
+                    style="@style/RowValue" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/RowDesc"
+                android:text="Refreshes the adult-domain list from HaGeZi and StevenBlack. Nothing else is downloaded." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_autoweekly"
+            style="@style/RowVertical">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Update automatically (weekly)" />
+
+                <Switch
+                    android:id="@+id/sw_autoweekly"
+                    style="@style/RowSwitch" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_applock"
+            style="@style/RowVertical">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Lock settings while on" />
+
+                <Switch
+                    android:id="@+id/sw_applock"
+                    style="@style/RowSwitch" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/RowDesc"
+                android:text="While protection is on, Settings, app info and device admin show a notice until it is turned off." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_schedule"
+            style="@style/RowVertical">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Schedule" />
+
+                <Switch
+                    android:id="@+id/sw_schedule"
+                    style="@style/RowSwitch" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/RowDesc"
+                android:text="Protection runs during this window and cannot be turned off inside it." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_sched_start"
+            style="@style/RowVertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Start time" />
+
+                <TextView
+                    android:id="@+id/val_sched_start"
+                    style="@style/RowValue" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_sched_end"
+            style="@style/RowVertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="End time" />
+
+                <TextView
+                    android:id="@+id/val_sched_end"
+                    style="@style/RowValue" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ================= VERSE REMINDER ================= -->
+
+        <TextView
+            style="@style/SectionHeader"
+            android:text="VERSE REMINDER" />
+
+        <LinearLayout
+            android:id="@+id/row_audio"
+            style="@style/RowVertical">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Recitation audio" />
+
+                <Switch
+                    android:id="@+id/sw_audio"
+                    style="@style/RowSwitch" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/RowDesc"
+                android:text="On plays the recitation. Off is discreet mode: silent text only, for public places." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_reciter"
+            style="@style/RowVertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Reciter" />
+
+                <TextView
+                    android:id="@+id/val_reciter"
+                    style="@style/RowValue" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/RowDesc"
+                android:text="Default is the recitation from the reference video. Others are downloaded once, then kept on-device." />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_preview"
+            style="@style/Button.Ghad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:text="@string/preview_verse"
+            android:textSize="14sp" />
+
+        <!-- ================= SYSTEM ================= -->
+
+        <TextView
+            style="@style/SectionHeader"
+            android:text="SYSTEM" />
+
+        <LinearLayout
+            android:id="@+id/row_p_vpn"
+            style="@style/RowVertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="VPN protection" />
+
+                <TextView
+                    android:id="@+id/val_p_vpn"
+                    style="@style/RowValue" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_p_overlay"
+            style="@style/RowVertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Display over other apps" />
+
+                <TextView
+                    android:id="@+id/val_p_overlay"
+                    style="@style/RowValue" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_p_notif"
+            style="@style/RowVertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Notifications" />
+
+                <TextView
+                    android:id="@+id/val_p_notif"
+                    style="@style/RowValue" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_p_battery"
+            style="@style/RowVertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Unrestricted battery" />
+
+                <TextView
+                    android:id="@+id/val_p_battery"
+                    style="@style/RowValue" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/RowDesc"
+                android:text="Lets the filter keep running without the system putting it to sleep." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_p_applock"
+            style="@style/RowVertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="App lock (accessibility)" />
+
+                <TextView
+                    android:id="@+id/val_p_applock"
+                    style="@style/RowValue" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/RowDesc"
+                android:text="Needed for the settings notice. Listens only for window changes; it never reads screen content." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_p_admin"
+            style="@style/RowVertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="Device admin" />
+
+                <TextView
+                    android:id="@+id/val_p_admin"
+                    style="@style/RowValue" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/RowDesc"
+                android:text="Prevents accidental removal of the app. No device policies are enforced." />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_about"
+            style="@style/RowVertical"
+            android:background="?android:attr/selectableItemBackground">
+
+            <LinearLayout
+                style="@style/RowHorizontal">
+
+                <TextView
+                    style="@style/RowLabel"
+                    android:text="About &amp; privacy" />
+
+                <TextView
+                    android:id="@+id/val_about"
+                    style="@style/RowValue"
+                    android:text="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:gravity="center"
+            android:lineSpacingExtra="3dp"
+            android:text="@string/privacy_note"
+            android:textColor="@color/dim"
+            android:textSize="11sp" />
+
+    </LinearLayout>
+</ScrollView>
